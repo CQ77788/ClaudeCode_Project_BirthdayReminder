@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(pkill -f \"node src/app.js\")",
+      "Bash(node src/app.js)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 2168)"
+    ]
+  }
+}
